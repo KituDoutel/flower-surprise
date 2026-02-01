@@ -20,7 +20,7 @@ Sebuah proyek interaktif HTML/CSS/JavaScript yang menampilkan animasi bunga magi
 
 ## 🚀 Demo Langsung
 
-Kunjungi demo langsung di: [https://yourusername.github.io/flower-surprise](https://yourusername.github.io/flower-surprise)
+Kunjungi demo langsung di: [https://flower-surprise-two.vercel.app/](https://flower-surprise-two.vercel.app/)
 
 ## 🛠️ Teknologi yang Digunakan
 
