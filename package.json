@@ -1,0 +1,19 @@
+{
+  "name": "digital-flower-garden",
+  "version": "1.0.0",
+  "description": "Animated flower garden with CSS animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "build:css": "sass scss/main.scss css/main.css --style compressed",
+    "watch:css": "sass --watch scss/main.scss css/main.css"
+  },
+  "keywords": [
+    "css-animations",
+    "web-animation",
+    "interactive-art",
+    "digital-gift"
+  ],
+  "author": "KiTu Doutel Dev",
+  "license": "MIT"
+}
